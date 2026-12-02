@@ -13,7 +13,8 @@ Everything the browser downloads is committed, so a push is a deploy.
 
 ## Working on it
 
-Requires Node 20+ (`.nvmrc` pins 24).
+Requires Node 20+ (`.nvmrc` pins 24) and Ruby for the dev server (WEBrick,
+bundled with Ruby - no gem install needed).
 
 ```sh
 npm install

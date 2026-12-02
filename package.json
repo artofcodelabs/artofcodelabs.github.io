@@ -8,7 +8,7 @@
   "scripts": {
     "build": "tailwindcss -i src/style.css -o assets/style.css --minify",
     "watch": "tailwindcss -i src/style.css -o assets/style.css --watch",
-    "serve": "python3 -m http.server 4000",
+    "serve": "ruby -run -e httpd . -p 4000",
     "start": "npm run watch & npm run serve"
   },
   "devDependencies": {
