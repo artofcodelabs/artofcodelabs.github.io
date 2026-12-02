@@ -42,5 +42,6 @@ src/style.css     Tailwind entry: design tokens, base rules, angled section edge
 assets/style.css  build output (committed)
 assets/img/       portrait + Loco logo (webp)
 assets/ext/       static files hotlinked from elsewhere - leave them alone
+favicon.ico       32x32; apple-touch-icon.png is 180x180 (iOS scales it down)
 CNAME             artofcode.co
 ```
