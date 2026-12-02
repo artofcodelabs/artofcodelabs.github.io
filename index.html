@@ -1,13 +1,408 @@
----
-layout: default
----
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-{% include index/first_page.html %}
+    <title>Art of Code</title>
+    <meta
+      name="description"
+      content="Art of Code is a boutique software studio founded and led by Zbigniew Humeniuk — Software Producer, Engineering Manager and full-stack developer based in Krakow, Poland."
+    />
+    <link rel="canonical" href="https://artofcode.co/" />
 
-{% include index/second_page.html %}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cutive&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/style.css" />
 
-{% include index/third_page.html %}
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  </head>
 
-{% include index/fourth_page.html %}
+  <body>
+    <!-- ============================== hero ============================== -->
+    <header class="flex h-dvh min-h-[560px] flex-col bg-white">
+      <nav
+        class="mx-auto flex h-[10%] w-full max-w-[75rem] flex-wrap items-center"
+      >
+        <a href="#about" class="alt w-3/12 px-[0.625rem] text-center lg:w-2/12">About</a>
+        <a href="#works" class="alt w-3/12 px-[0.625rem] text-center lg:w-2/12">
+          <span class="sm:hidden">Works</span>
+          <span class="hidden sm:inline">Recent Works</span>
+        </a>
+        <a href="#open-source" class="alt w-3/12 px-[0.625rem] text-center lg:w-2/12">
+          <span class="sm:hidden">OS</span>
+          <span class="hidden sm:inline">Open Source</span>
+        </a>
+        <a href="#contact" class="alt w-3/12 px-[0.625rem] text-center lg:w-2/12">
+          <span class="sm:hidden">Info</span>
+          <span class="hidden sm:inline">Contact</span>
+        </a>
+      </nav>
 
-{% include index/last_page.html %}
+      <div class="mx-auto flex h-[80%] w-full max-w-[75rem] items-center">
+        <div class="w-full px-[0.625rem]">
+          <p class="mb-[1.82025rem] pr-[2.8%]">
+          <svg viewBox="0 0 1250 498" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+              <defs>
+                  <path d="M134.841382,269 C60.5293583,269 0.287560383,208.782299 0.287560383,134.5 C0.287560383,60.2177012 60.5293583,0 134.841382,0 C209.153406,0 269.395203,60.2177012 269.395203,134.5 C269.395203,208.782299 209.153406,269 134.841382,269 Z M135.054022,229 C187.265815,229 229.591837,186.690909 229.591837,134.5 C229.591837,82.3090911 187.265815,40 135.054022,40 C82.842228,40 40.5162065,82.3090911 40.5162065,134.5 C40.5162065,186.690909 82.842228,229 135.054022,229 Z" id="aoc-path-1"></path>
+              </defs>
+              <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                  <g>
+                      <g transform="translate(130.000000, 0.000000)">
+                          <g transform="translate(378.203281, 114.500000)">
+                              <g>
+                                  <use fill="#333333" fill-rule="evenodd" xlink:href="#aoc-path-1"></use>
+                                  <path stroke="#333333" stroke-width="0.5" d="M134.841382,268.75 C60.6674071,268.75 0.537560383,208.644205 0.537560383,134.5 C0.537560383,60.3557947 60.6674071,0.25 134.841382,0.25 C209.015357,0.25 269.145203,60.3557947 269.145203,134.5 C269.145203,208.644205 209.015357,268.75 134.841382,268.75 Z M135.054022,229.25 C187.403864,229.25 229.841837,186.829002 229.841837,134.5 C229.841837,82.1709976 187.403864,39.75 135.054022,39.75 C82.7041792,39.75 40.2662065,82.1709976 40.2662065,134.5 C40.2662065,186.829002 82.7041792,229.25 135.054022,229.25 Z"></path>
+                              </g>
+                          </g>
+                          <g transform="translate(621.800720, 0.000000)">
+                              <path d="M344.04917,153.700219 C319.715232,129.47449 286.156875,114.5 249.09964,114.5 C174.787616,114.5 114.545818,174.717701 114.545818,249 C114.545818,323.282299 174.787616,383.5 249.09964,383.5 C286.307016,383.5 319.987104,368.403923 344.344489,344.004867 L343.939333,343.612305 L316.096266,315.846786 C299.011696,332.931169 275.405618,343.498718 249.330369,343.498718 C197.193165,343.498718 154.92761,301.25007 154.92761,249.133721 C154.92761,197.017371 197.193165,154.768723 249.330369,154.768723 C275.196184,154.768723 298.632333,165.167199 315.683342,182.010258 L344.04917,153.700219 Z" id="Oval-4" fill="#333333"></path>
+                              <g stroke="#000000" stroke-width="0.5">
+                                  <path d="M248.84954,0.25 L248.84954,497.75" stroke-linecap="square"></path>
+                                  <path d="M154.661474,0.25 L154.661474,497.75" stroke-linecap="square"></path>
+                                  <path d="M344.127886,0.25 L344.127886,497.75" stroke-linecap="square"></path>
+                                  <ellipse cx="249.09964" cy="249" rx="134.303822" ry="134.25"></ellipse>
+                                  <ellipse cx="249.09964" cy="249" rx="94.5378151" ry="94.5"></ellipse>
+                                  <ellipse cx="248.59944" cy="246.5" rx="222.589036" ry="222.5"></ellipse>
+                                  <path d="M0.75030012,0.25 L497.94918,497.25" stroke-linecap="square"></path>
+                                  <path d="M0.25010004,0.25 L497.44898,497.25" stroke-linecap="square" transform="translate(248.849540, 248.750000) scale(1, -1) translate(-248.849540, -248.750000) "></path>
+                                  <path d="M0.25010004,248.75 L497.94918,248.75" stroke-linecap="square"></path>
+                              </g>
+                          </g>
+                          <path d="M276.50701,363.5 L34.7214817,363.5 L155.614246,154.450833 L276.50701,363.5 Z" stroke="#333333" stroke-width="40"></path>
+                      </g>
+                  </g>
+              </g>
+          </svg>
+          </p>
+        </div>
+      </div>
+
+      <div class="flex h-[10%] items-end justify-center pb-[0.75rem]">
+        <a href="#about" aria-label="Scroll to content" class="alt animate-tada block">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- ============================== about ============================= -->
+    <section
+      id="about"
+      class="edge edge-in-down edge-out-up bg-sun [--edge-in:#fff] [--edge-out:var(--color-grass)]"
+    >
+      <div class="mx-auto max-w-[75rem] pt-[8.328rem] pb-[5.8905rem]">
+        <h2 class="mb-[3.6405rem] text-center">About</h2>
+
+        <div class="flex flex-wrap justify-center">
+          <div class="w-11/12 px-[0.625rem] sm:w-5/12 lg:w-3/12">
+            <p class="mb-[1.75rem]">
+              <img
+                src="/assets/img/zbig.webp"
+                width="224"
+                height="224"
+                alt="Zbigniew Humeniuk"
+                class="mx-auto size-[224px] rounded-full"
+              />
+            </p>
+          </div>
+
+          <div class="w-11/12 px-[0.625rem] sm:w-7/12">
+            <p class="mb-[1.75rem]">
+              <b>Art of Code</b> is a boutique software studio founded and led by Zbigniew
+              Humeniuk &mdash; a&nbsp;seasoned Software Producer, hands-on Engineering
+              Manager, and full-stack developer with a&nbsp;focus on FinTech and web
+              applications.<br />
+              Since 2008, Zbig has designed and built modern, scalable systems using
+              <a href="https://rubyonrails.org" class="alt">Ruby on Rails</a>,
+              <a href="https://react.dev" class="alt">React</a>,
+              <a href="https://vitejs.dev" class="alt">Vite</a>,
+              <a href="https://en.wikipedia.org/wiki/HTML5" class="alt">HTML5</a> and
+              <a href="https://tailwindcss.com" class="alt">Tailwind CSS</a>. He&rsquo;s the
+              creator of
+              <a href="https://github.com/locoframework" class="alt">Loco</a>, an
+              open-source framework for building reactive Rails applications with structured
+              frontend code.<br />
+              Beyond development, Zbig leads engineering teams, architects solutions, fosters
+              high-quality coding practices and advocates pragmatic programming.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== works ============================= -->
+    <section
+      id="works"
+      class="edge edge-out-up bg-grass [--edge-out:var(--color-river)]"
+    >
+      <div class="mx-auto max-w-[75rem] pt-[2.6405rem] pb-[6.7655rem]">
+        <h2 class="mb-[3.6405rem] text-center">Some Works</h2>
+
+        <!-- FollowUp -->
+        <div class="flex flex-wrap justify-center">
+          <div class="w-11/12 px-[0.625rem] sm:w-5/12 lg:w-3/12">
+            <div class="mx-auto mb-[1.82025rem] size-[224px] rounded-full bg-grass-dark pt-[36px] text-center">
+              <svg class="mx-auto" width="134" viewBox="0 0 61 69" xmlns="http://www.w3.org/2000/svg" fill="#fff">
+                <path d="M56.4125,16.6 L43.9125,3.8 C42.3125,2.4 40.5125,1.7 38.3125,1.7 L20.8125,1.7 C21.9125,2.5 26.0125,6.8 33.1125,14.5 C34.7125,15.9 36.6125,16.6 38.7125,16.6 L56.4125,16.6 Z M3.4125,27.7 L7.8125,39.9 C8.3125,41.5 9.5125,42.4 11.3125,42.5 L45.5125,42.5 L42.5125,33.9 C41.5125,31.3 40.5125,29.6 39.4125,28.7 C38.6125,28.1 37.5125,27.8 36.0125,27.8 C14.5125,27.8 3.7125,27.8 3.4125,27.7 Z M13.0125,26.1 L13.0125,12 C6.7125,16.2 3.2125,18.9 2.5125,20.1 C1.8125,21.2 1.7125,22.4 2.0125,23.6 C2.4125,25.2 3.6125,26 5.6125,26.1 L13.0125,26.1 Z M60.4125,18.2 L38.7125,18.2 C35.7125,18.2 33.2125,17.2 31.3125,15.1 L31.3125,26.1 L36.0125,26.1 C38.0125,26.1 39.6125,26.6 40.7125,27.6 C42.0125,28.6 43.1125,30.6 44.1125,33.3 L48.0125,44.1 L31.3125,44.1 L31.3125,69 L28.3125,69 C24.4125,68.7 21.2125,67.7 18.7125,66 C14.9125,63.4 13.0125,59.3 13.0125,53.7 L13.0125,44.1 L11.3125,44.1 C8.7125,44 6.9125,42.8 6.1125,40.4 C2.1125,29.4 0.1125,23.6 0.0125,23 C-0.0875,21.1 0.4125,19.5 1.5125,18.3 C2.7125,17 5.3125,15 9.2125,12.5 C10.8125,11.4 13.0125,11.1 13.0125,9.9 C12.9125,6.1 13.0125,4.2 12.9125,4.2 C12.9125,3 13.2125,2 13.8125,1.3 C14.4125,0.4 15.3125,0 16.4125,0 L38.3125,0 C41.0125,0 43.2125,0.8 45.2125,2.6 L60.4125,18.2 Z" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="w-11/12 px-[0.625rem] sm:w-7/12">
+            <p class="mb-[1.75rem]">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.8 3H7a1.5 1.5 0 0 0-1.5 1.5v15A1.5 1.5 0 0 0 7 21h10a1.5 1.5 0 0 0 1.5-1.5V7.7L13.8 3Z"/><path d="M13.6 3.3v4.5h4.6"/><path d="M8.5 12.8h7M8.5 16.3h7"/></svg>&nbsp;<a href="https://followup.cc" class="alt"
+                ><b>FollowUp and FollowUp Personal CRM</b></a
+              >
+              is a lightweight productivity suite and
+              <a href="https://developer.chrome.com/docs/extensions" class="alt"
+                >Chrome extension</a
+              >
+              designed to streamline communication and task management from your inbox. The
+              newer version is built on
+              <a href="https://kubernetes.io" class="alt">Kubernetes</a> and
+              <a href="https://cloud.google.com" class="alt">Google Cloud Platform</a>,
+              leveraging his
+              <a href="https://github.com/locoframework" class="alt">Loco</a> framework for
+              real-time interaction.
+            </p>
+            <p class="mb-[1.75rem]">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.8v5.4l3.4 2"/></svg>&nbsp;Zbig maintained and developed the backend systems (<a
+                href="https://rubyonrails.org"
+                class="alt"
+                >Ruby on Rails</a
+              >) in 2017 and 2018.
+            </p>
+            <p class="mb-[1.75rem]">
+              <span class="tag">#ruby</span> <span class="tag">#rails</span>
+              <span class="tag">#docker</span> <span class="tag">#kubernetes</span>
+              <span class="tag">#google-cloud-platform</span> <span class="tag">#es6</span>
+              <span class="tag">#react</span> <span class="tag">#webpack</span>
+              <span class="tag">#loco</span> <span class="tag">#google-api</span>
+            </p>
+            <hr class="mb-[2.375rem]" />
+          </div>
+        </div>
+
+        <!-- EkoSkaner -->
+        <div class="flex flex-wrap justify-center">
+          <div class="w-11/12 px-[0.625rem] sm:w-5/12 lg:w-3/12">
+            <div
+              class="mx-auto mb-[1.82025rem] size-[224px] rounded-full bg-grass-dark pt-[26px] pl-[10px] text-center"
+            >
+              <svg class="mx-auto" width="166" viewBox="0 0 500 500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                  <defs>
+                      <path d="M4.88671817,68.0600239 C45.3748391,-65.3443094 353.729114,33.3485642 413.042495,67.2840839 C414.135584,110.17925 405.120101,145.721173 385.502434,167.825138 C347.266027,210.907538 281.704572,216.193397 262.944342,218.220131 C259.424101,217.423458 40.0498566,173.613885 22.7472662,155.799952 C22.7472651,155.799952 -10.8635014,129.313357 4.88671817,68.0600239 Z" id="ekoskaner-path-1"></path>
+                  </defs>
+                  <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                      <g>
+                          <g transform="translate(40.000000, 44.000000)">
+                              <g>
+                                  <path d="M3.12830413,151.864685 C4.64590212,154.686535 35.4697799,214.96607 12.5474981,314.155487 C0.0477799682,375.503943 -4.77647105,414.284666 35.4697796,429.928243 C46.0317637,433.469969 56.666136,431.533118 60.7855276,430.823397 C84.1636983,426.795622 94.6833525,411.666466 104.26743,395.726663 C126.44936,360.615317 122.506867,316.896717 159.285675,303.613276 C230.439154,282.771012 159.620578,211.10288 262.806504,222.219704" id="Oval-1" stroke="#4e8c5d" stroke-width="24.33024" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"></path>
+                                  <g stroke-linecap="square" stroke-linejoin="round">
+                                      <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#ekoskaner-path-1"></use>
+                                      <path stroke="#4e8c5d" stroke-width="24.33024" d="M14.6619655,164.900312 C23.8096369,173.357576 52.4954,182.454982 103.02983,195.110074 C114.370172,197.949981 126.587809,200.89233 139.564281,203.918417 C165.625791,209.995908 193.454452,216.117385 221.713944,222.08815 C237.867266,225.50108 261.251538,230.309791 260.259135,230.085198 L262.235925,230.532569 L264.250981,230.314876 C264.937668,230.24069 268.450175,229.873105 269.522136,229.758075 C272.006341,229.4915 274.228795,229.238222 276.526461,228.954271 C282.609467,228.202517 288.517785,227.317699 294.572095,226.20419 C310.603909,223.255618 325.920147,219.017129 340.42654,213.038562 C361.932144,204.175386 380.303157,192.010095 394.600948,175.900234 C416.184028,151.581765 426.391401,113.583433 425.203667,66.9741833 L425.029173,60.1266516 L419.083742,56.7250365 C402.342003,47.146429 370.188677,34.2602439 333.596004,22.7263705 C290.819342,9.24332656 245.580633,-1.38996741 203.552287,-7.13348314 C153.260468,-14.0062698 109.31933,-13.7258447 74.4208524,-4.90778427 C32.545577,5.67315604 4.17495386,28.5169618 -6.75408225,64.5270492 L-6.83002436,64.7772709 L-6.89514415,65.0305248 C-14.4723034,94.4984477 -12.3611728,119.523624 -3.1804527,139.897725 C0.115531347,147.212261 4.11153089,153.418477 8.44696942,158.552809 C10.0115216,160.405661 11.5283814,162.006531 12.9550433,163.361876 C13.6146569,163.988516 14.1883244,164.500602 14.6619655,164.900312 Z"></path>
+                                  </g>
+                                  <path d="M270.871816,201.272966 C346.174184,192.837664 399.114083,161.901507 395.630347,71.8030433" id="Path-3-Copy" stroke="#4e8c5d" stroke-width="18.24768" stroke-linecap="round" stroke-linejoin="round"></path>
+                                  <path d="M286.011604,123.854501 C274.808287,140.616566 259.759654,222.566361 259.759654,222.566361" id="Path-3" stroke="#4e8c5d" stroke-width="24.33024" stroke-linecap="round"></path>
+                                  <path d="M284.14302,128.322213 C284.14302,128.322213 313.329678,60.9943387 418.457791,60.9943387" id="Path-37" stroke="#4e8c5d" stroke-width="24.33024" stroke-linecap="round" stroke-linejoin="bevel"></path>
+                                  <path d="M6.13210523,37.7640026 C-6.06864775,75.5649812 249.602695,118.431575 282.181804,122.287467" id="Path-41" stroke="#4e8c5d" stroke-width="24.33024" stroke-linecap="round"></path>
+                                  <path d="M187.548279,213.218919 C143.203902,223.354597 159.836536,254.529033 123.815375,342.941951" id="Path-61" stroke="#4e8c5d" stroke-width="18.24768" stroke-linecap="round" stroke-linejoin="bevel" transform="translate(155.681827, 278.080435) rotate(1.000000) translate(-155.681827, -278.080435) "></path>
+                              </g>
+                          </g>
+                      </g>
+                  </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="w-11/12 px-[0.625rem] sm:w-7/12">
+            <p class="mb-[1.75rem]">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.8 3H7a1.5 1.5 0 0 0-1.5 1.5v15A1.5 1.5 0 0 0 7 21h10a1.5 1.5 0 0 0 1.5-1.5V7.7L13.8 3Z"/><path d="M13.6 3.3v4.5h4.6"/><path d="M8.5 12.8h7M8.5 16.3h7"/></svg>&nbsp;<a href="https://skaner.ekobilet.pl" class="alt"
+                ><b>EkoSkaner</b></a
+              >
+              is an offline-ready web app for ticket validation, integrated with Ekobilet via
+              API.<br />
+              Built with barcode scanner support, browser-side sync using
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers"
+                class="alt"
+                >Service Workers</a
+              >, and full offline mode.<br />
+              EkoSkaner has been using the
+              <a href="https://github.com/locoframework" class="alt">Loco</a> framework since
+              day one.
+            </p>
+            <p class="mb-[1.75rem]">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.8v5.4l3.4 2"/></svg>&nbsp;Created solely by Zbig in the first 3 months of 2016.
+            </p>
+            <p class="mb-[1.75rem]">
+              <span class="tag">#ruby</span> <span class="tag">#rails</span>
+              <span class="tag">#coffeescript</span> <span class="tag">#loco</span>
+              <span class="tag">#serviceworker</span>
+            </p>
+            <hr class="mb-[2.375rem]" />
+          </div>
+        </div>
+
+        <!-- Ekobilet -->
+        <div class="flex flex-wrap justify-center">
+          <div class="w-11/12 px-[0.625rem] sm:w-5/12 lg:w-3/12">
+            <div class="mx-auto mb-[1.82025rem] size-[224px] rounded-full bg-grass-dark pt-[40px] text-center">
+              <svg class="mx-auto" width="142" viewBox="0 0 672 672" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                  <defs></defs>
+                  <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                      <g id="Artboard">
+                          <g>
+                              <rect id="Rectangle-2" fill="#FFFFFF" fill-rule="nonzero" x="0" y="0" width="672" height="672"></rect>
+                              <g id="outside">
+                                  <path d="M0,0 L672,0 L672,672 L0,672 L0,0 L0,0 Z M98.3414634,98.3414634 L573.658537,98.3414634 L573.658537,573.658537 L98.3414634,573.658537 L98.3414634,98.3414634 L98.3414634,98.3414634 Z" id="Combined-Shape" fill="#327243" fill-rule="nonzero"></path>
+                                  <path d="M0,0 L672,0 L672,672 M98.3414634,98.3414634 L573.658537,98.3414634 L573.658537,573.658537" id="Combined-Shape-Copy" fill="#60AE75" fill-rule="nonzero"></path>
+                                  <rect id="Bialy-blok" fill="#FFFFFF" x="97.2255319" y="97.2255319" width="477.548936" height="477.548936"></rect>
+                              </g>
+                              <g id="inside" transform="translate(204.878049, 204.878049)" fill-rule="nonzero">
+                                  <rect id="Rectangle" fill="#60AE75" x="0" y="0" width="262.243902" height="262.243902"></rect>
+                                  <polygon id="Rectangle-Copy" fill="#8AC69A" points="0 0 262.243902 0 262.243902 262.243902"></polygon>
+                              </g>
+                          </g>
+                      </g>
+                  </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="w-11/12 px-[0.625rem] sm:w-7/12">
+            <p class="mb-[1.75rem]">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.8 3H7a1.5 1.5 0 0 0-1.5 1.5v15A1.5 1.5 0 0 0 7 21h10a1.5 1.5 0 0 0 1.5-1.5V7.7L13.8 3Z"/><path d="M13.6 3.3v4.5h4.6"/><path d="M8.5 12.8h7M8.5 16.3h7"/></svg>&nbsp;<a href="https://ekobilet.pl" class="alt"><b>Ekobilet</b></a>
+              (pol. bilet = ticket) is a ticket sales platform supporting both e-tickets and
+              POS-printed tickets.<br />
+              Used by event organizers to manage sales and distribution.
+            </p>
+            <p class="mb-[1.75rem]">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.8v5.4l3.4 2"/></svg>&nbsp;Developed and maintained by Zbig between 2010 and 2017.
+            </p>
+            <p class="mb-[1.75rem]">
+              <span class="tag">#ruby</span> <span class="tag">#rails</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== open source ========================== -->
+    <section
+      id="open-source"
+      class="edge edge-out-down bg-river [--edge-out:var(--color-midnight)]"
+    >
+      <div class="mx-auto max-w-[75rem] pt-[2.6405rem] pb-[6.7655rem]">
+        <h2 class="mb-[4.3905rem] text-center">Open Source</h2>
+
+        <div class="flex flex-wrap justify-center">
+          <div class="w-11/12 px-[0.625rem] sm:w-5/12 lg:w-3/12">
+            <p class="mb-[1.75rem]">
+              <img
+                src="/assets/img/loco.webp"
+                width="224"
+                height="224"
+                alt="Loco framework logo"
+                class="mx-auto size-[224px] rounded-[16%]"
+              />
+            </p>
+          </div>
+
+          <div class="w-11/12 px-[0.625rem] sm:w-7/12">
+            <p class="mb-[1.75rem]">
+              <a href="https://locoframework.org" class="alt"><b>Loco</b></a> is a dual-part
+              framework.
+              <a href="https://github.com/locoframework/loco-js" class="alt">Loco-JS</a>
+              provides structure and real-time capabilities for frontend JavaScript.<br />
+              <a href="https://github.com/locoframework/loco-rails" class="alt">Loco-Rails</a>
+              enhances <a href="https://rubyonrails.org" class="alt">Rails</a> with
+              conventions for modern, reactive apps. Find detailed docs and usage examples in
+              the repositories.
+            </p>
+            <p class="mb-[1.75rem]">
+              <a href="https://github.com/locoframework" class="alt">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.4 13.6a4 4 0 0 0 5.7 0l2.5-2.5a4 4 0 0 0-5.7-5.7l-1.4 1.4"/><path d="M13.6 10.4a4 4 0 0 0-5.7 0l-2.5 2.5a4 4 0 0 0 5.7 5.7l1.4-1.4"/></svg> Repositories
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= contact ============================ -->
+    <section id="contact" class="bg-midnight pt-[0.375rem] pb-[2.25rem] text-white">
+      <div
+        class="mx-auto flex min-h-[10.125rem] max-w-[75rem] flex-wrap items-center justify-around"
+      >
+        <div class="my-[0.625rem] w-11/12 px-[0.625rem] sm:w-6/12 lg:w-3/12">
+          Zbigniew Humeniuk<br />
+          <b>Art of Code</b>
+        </div>
+
+        <div class="my-[0.625rem] w-11/12 px-[0.625rem] sm:w-6/12 lg:w-3/12">
+          Krak&oacute;w<br />
+          Poland
+        </div>
+
+        <div class="my-[0.625rem] w-11/12 px-[0.625rem] sm:w-6/12 lg:w-3/12">
+          Contact<br />
+          <a id="contact-email" href="#">&#9617;&#9618;&#9608;&#9619;&#9617;</a>
+        </div>
+
+        <div class="my-[0.625rem] w-11/12 px-[0.625rem] sm:w-6/12 lg:w-3/12">
+          <a href="https://twitter.com/artofcode_co"><svg class="icon" viewBox="0 0 16 16"><path fill="currentColor" d="M15.969,3.058c-0.586,0.26-1.217,0.436-1.878,0.515c0.675-0.405,1.194-1.045,1.438-1.809c-0.632,0.375-1.332,0.647-2.076,0.793c-0.596-0.636-1.446-1.033-2.387-1.033c-1.806,0-3.27,1.464-3.27,3.27 c0,0.256,0.029,0.506,0.085,0.745C5.163,5.404,2.753,4.102,1.14,2.124C0.859,2.607,0.698,3.168,0.698,3.767 c0,1.134,0.577,2.135,1.455,2.722C1.616,6.472,1.112,6.325,0.671,6.08c0,0.014,0,0.027,0,0.041c0,1.584,1.127,2.906,2.623,3.206 C3.02,9.402,2.731,9.442,2.433,9.442c-0.211,0-0.416-0.021-0.615-0.059c0.416,1.299,1.624,2.245,3.055,2.271 c-1.119,0.877-2.529,1.4-4.061,1.4c-0.264,0-0.524-0.015-0.78-0.046c1.447,0.928,3.166,1.469,5.013,1.469 c6.015,0,9.304-4.983,9.304-9.304c0-0.142-0.003-0.283-0.009-0.423C14.976,4.29,15.531,3.714,15.969,3.058z"/> </svg> artofcode_co</a><br />
+          <a href="https://github.com/artofcodelabs"><svg class="icon" viewBox="0 0 16 16"><path fill="currentColor" d="M7.999,0.431c-4.285,0-7.76,3.474-7.76,7.761 c0,3.428,2.223,6.337,5.307,7.363c0.388,0.071,0.53-0.168,0.53-0.374c0-0.184-0.007-0.672-0.01-1.32 c-2.159,0.469-2.614-1.04-2.614-1.04c-0.353-0.896-0.862-1.135-0.862-1.135c-0.705-0.481,0.053-0.472,0.053-0.472 c0.779,0.055,1.189,0.8,1.189,0.8c0.692,1.186,1.816,0.843,2.258,0.645c0.071-0.502,0.271-0.843,0.493-1.037 C4.86,11.425,3.049,10.76,3.049,7.786c0-0.847,0.302-1.54,0.799-2.082C3.768,5.507,3.501,4.718,3.924,3.65 c0,0,0.652-0.209,2.134,0.796C6.677,4.273,7.34,4.187,8,4.184c0.659,0.003,1.323,0.089,1.943,0.261 c1.482-1.004,2.132-0.796,2.132-0.796c0.423,1.068,0.157,1.857,0.077,2.054c0.497,0.542,0.798,1.235,0.798,2.082 c0,2.981-1.814,3.637-3.543,3.829c0.279,0.24,0.527,0.713,0.527,1.437c0,1.037-0.01,1.874-0.01,2.129 c0,0.208,0.14,0.449,0.534,0.373c3.081-1.028,5.302-3.935,5.302-7.362C15.76,3.906,12.285,0.431,7.999,0.431z"/></svg> artofcodelabs</a><br />
+          <a href="https://github.com/locoframework"><svg class="icon" viewBox="0 0 16 16"><path fill="currentColor" d="M7.999,0.431c-4.285,0-7.76,3.474-7.76,7.761 c0,3.428,2.223,6.337,5.307,7.363c0.388,0.071,0.53-0.168,0.53-0.374c0-0.184-0.007-0.672-0.01-1.32 c-2.159,0.469-2.614-1.04-2.614-1.04c-0.353-0.896-0.862-1.135-0.862-1.135c-0.705-0.481,0.053-0.472,0.053-0.472 c0.779,0.055,1.189,0.8,1.189,0.8c0.692,1.186,1.816,0.843,2.258,0.645c0.071-0.502,0.271-0.843,0.493-1.037 C4.86,11.425,3.049,10.76,3.049,7.786c0-0.847,0.302-1.54,0.799-2.082C3.768,5.507,3.501,4.718,3.924,3.65 c0,0,0.652-0.209,2.134,0.796C6.677,4.273,7.34,4.187,8,4.184c0.659,0.003,1.323,0.089,1.943,0.261 c1.482-1.004,2.132-0.796,2.132-0.796c0.423,1.068,0.157,1.857,0.077,2.054c0.497,0.542,0.798,1.235,0.798,2.082 c0,2.981-1.814,3.637-3.543,3.829c0.279,0.24,0.527,0.713,0.527,1.437c0,1.037-0.01,1.874-0.01,2.129 c0,0.208,0.14,0.449,0.534,0.373c3.081-1.028,5.302-3.935,5.302-7.362C15.76,3.906,12.285,0.431,7.999,0.431z"/></svg> locoframework</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== footer ============================ -->
+    <footer class="bg-ink py-[1.125rem] text-white">
+      <div class="mx-auto flex max-w-[75rem] flex-wrap items-center justify-around">
+        <div class="w-11/12 px-[0.625rem] sm:w-6/12 lg:w-9/12">
+          &copy; <span id="year">&#9617;&#9618;&#9608;&#9619;</span> Art of Code
+        </div>
+        <div class="w-11/12 px-[0.625rem] sm:w-6/12 lg:w-3/12">Made in the meantime</div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Keep the address out of the markup, and scramble it on the way in.
+      (function () {
+        var el = document.getElementById("contact-email");
+        var email = ["hello", "artofcode.co"].join("@");
+        var noise = "█▓▒░<>/";
+        var rand = function (n) {
+          var out = "";
+          while (out.length < n) out += noise[(Math.random() * noise.length) | 0];
+          return out;
+        };
+
+        el.textContent = rand(email.length);
+        var scramble = setInterval(function () {
+          el.textContent = rand(email.length);
+        }, 161);
+
+        setTimeout(function () {
+          clearInterval(scramble);
+          el.href = "mailto:" + email;
+          var shown = 0;
+          var reveal = setInterval(function () {
+            shown += 1;
+            el.textContent = email.slice(0, shown) + rand(email.length - shown);
+            if (shown >= email.length) clearInterval(reveal);
+          }, 1000 / email.length);
+        }, 1000);
+      })();
+    </script>
+  </body>
+</html>
