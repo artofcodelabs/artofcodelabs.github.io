@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ *
+ * Design tokens (carried over from the original Foundation/SCSS build)
+ * ------------------------------------------------------------------ */
+@theme {
+  --font-mono: "Courier New", Courier, monospace;
+  --font-display: Cutive, Georgia, serif;
+
+  --color-ink: #111;
+  --color-sun: #f1c548;
+  --color-grass: #63cb71;
+  --color-grass-dark: #44af62;
+  --color-river: #4098dc;
+  --color-midnight: #2c3f51;
+  --color-asphalt: #344a5f;
+  --color-concrete: #95a6a7;
+  --color-asbestos: #7f8c8d;
+  --color-tag: #98cea5;
+  --color-jay: #61d3f9;
+  --color-jay-dark: #50b2d7;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--color-ink);
+    font-family: var(--font-mono);
+    font-size: 18px;
+    line-height: 1.5;
+    font-kerning: normal;
+    color: #0a0a0a;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: 2.25rem;
+    font-weight: 400;
+  }
+
+  a {
+    color: var(--color-jay);
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: var(--color-jay-dark);
+    text-decoration: underline;
+  }
+
+  /* Muted links used inside the coloured sections */
+  a.alt {
+    color: var(--color-asphalt);
+  }
+
+  a.alt:hover {
+    color: var(--color-midnight);
+  }
+
+  hr {
+    height: 0;
+    border: none;
+    border-bottom: 1px dotted var(--color-asbestos);
+  }
+
+  svg.icon {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    margin-bottom: 2px;
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ * Angled section edges
+ *
+ * The original used two 2800x100 SVGs drawn at natural size and centred
+ * in a 100px band, so the diagonal rises 100px over 2800px and only the
+ * middle slice is visible. `--slant` reproduces that rise for the
+ * current viewport; the band stays 100px tall.
+ * ------------------------------------------------------------------ */
+@layer components {
+  .tag {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 0 4px;
+    border-radius: 4px;
+    background-color: var(--color-tag);
+  }
+
+  .edge {
+    --slant: min(calc(100vw / 28), 100px);
+    position: relative;
+  }
+
+  .edge::before,
+  .edge::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 100px;
+    z-index: 1;
+  }
+
+  /* Wedge of the *previous* section bleeding into the top of this one. */
+  .edge::before {
+    top: 0;
+    background: var(--edge-in);
+  }
+
+  /* Wedge of the *next* section bleeding into the bottom of this one. */
+  .edge::after {
+    bottom: 0;
+    background: var(--edge-out);
+  }
+
+  /* Boundary descending from left to right. */
+  .edge-in-down::before {
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% calc(50px + var(--slant) / 2),
+      0 calc(50px - var(--slant) / 2)
+    );
+  }
+
+  .edge-out-down::after {
+    clip-path: polygon(
+      0 calc(50px - var(--slant) / 2),
+      100% calc(50px + var(--slant) / 2),
+      100% 100%,
+      0 100%
+    );
+  }
+
+  /* Boundary ascending from left to right. */
+  .edge-out-up::after {
+    clip-path: polygon(
+      0 calc(50px + var(--slant) / 2),
+      100% calc(50px - var(--slant) / 2),
+      100% 100%,
+      0 100%
+    );
+  }
+}
+
+@layer utilities {
+  /* animate.css "tada", trimmed to what the scroll hint actually used. */
+  @keyframes tada {
+    0%,
+    100% {
+      transform: scale3d(1, 1, 1);
+    }
+    10%,
+    20% {
+      transform: scale3d(0.9, 0.9, 0.9) rotate(-3deg);
+    }
+    30%,
+    50%,
+    70%,
+    90% {
+      transform: scale3d(1.1, 1.1, 1.1) rotate(3deg);
+    }
+    40%,
+    60%,
+    80% {
+      transform: scale3d(1.1, 1.1, 1.1) rotate(-3deg);
+    }
+  }
+
+  .animate-tada {
+    animation: tada 1s linear infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-tada {
+      animation: none;
+    }
+  }
+}
